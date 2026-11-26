@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@300;400;500;600&display=swap");
+:root { --text: #16212b; --muted: #5d6975; --accent: #3a5f82; --rule: #e3e8ed; --bg: #f7fafc; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif; color: var(--text); background: var(--bg); line-height: 1.55; font-size: 18px; }
+header { background: linear-gradient(180deg, #c6e1f6 0%, #eaf4fb 100%); }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+nav { display: flex; gap: 22px; align-items: center; padding: 20px 0; flex-wrap: wrap; }
+nav a { color: var(--accent); text-decoration: none; font-weight: 500; }
+nav .brand { color: var(--text); font-size: 22px; font-weight: 600; margin-right: auto; }
+.hero { padding: 48px 0 64px; }
+h1 { font-size: 44px; font-weight: 400; letter-spacing: -0.02em; line-height: 1.1; margin: 0 0 16px; }
+h2 { font-size: 26px; font-weight: 500; margin: 40px 0 10px; }
+h3 { font-size: 20px; font-weight: 600; margin: 24px 0 6px; }
+main { padding: 16px 0 64px; }
+.note { background: #fff; border: 1px solid var(--rule); border-radius: 16px; padding: 14px 18px; color: var(--muted); font-size: 16px; }
+.lead { font-size: 21px; color: #2b3a47; max-width: 34em; }
+table { border-collapse: collapse; width: 100%; font-size: 16px; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+footer { border-top: 1px solid var(--rule); padding: 24px 0 40px; color: var(--muted); font-size: 15px; }
+footer a { color: var(--accent); }
+a { color: var(--accent); }
